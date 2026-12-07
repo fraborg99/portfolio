@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Francesco — Machine Learning Lead focused on Computer Vision, 3D Perception and taking ML systems from prototypes to production.">
+  <meta name="theme-color" content="#101411">
+  <title>Francesco — Machine Learning & Computer Vision</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Francesco home">FB<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a class="nav-contact" href="#contact">Get in touch <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO THE RIGHT OPPORTUNITY <span class="eyebrow-line"></span> LAUSANNE, SWITZERLAND</div>
+        <h1>Building intelligent<br>systems that work<br><em>in the real world.</em></h1>
+        <p class="hero-lede">I'm Francesco — a Machine Learning Lead focused on Computer Vision and 3D Perception. I turn ideas and prototypes into reliable products, from data and models to deployment and continuous improvement.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore selected work <span>↓</span></a>
+          <a class="text-link" href="mailto:YOUR_EMAIL@example.com">Get in touch <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Abstract visual representation of a computer vision point cloud">
+        <div class="visual-top"><span>FIG. 01 / PERCEPTION</span><span>46°31' N — 6°38' E</span></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="crosshair crosshair-a"></div><div class="crosshair crosshair-b"></div>
+        <div class="point-cloud" aria-hidden="true"></div>
+        <div class="visual-label label-a"><span class="label-key">01</span> RGB-D INPUT</div>
+        <div class="visual-label label-b"><span class="label-key">02</span> 3D RECONSTRUCTION</div>
+        <div class="visual-bottom"><span>DEPTH / GEOMETRY / CONTEXT</span><span class="visual-coord">X 0.42&nbsp;&nbsp; Y 1.08&nbsp;&nbsp; Z 0.76</span></div>
+      </div>
+      <div class="hero-index"><span>01</span><span class="index-rule"></span><span>INTRODUCTION</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Areas of expertise"><div class="ticker-track"><span>COMPUTER VISION</span><b>✳</b><span>3D PERCEPTION</span><b>✳</b><span>APPLIED AI</span><b>✳</b><span>ML SYSTEMS</span><b>✳</b><span>TECHNICAL LEADERSHIP</span><b>✳</b><span>COMPUTER VISION</span><b>✳</b><span>3D PERCEPTION</span><b>✳</b><span>APPLIED AI</span><b>✳</b><span>ML SYSTEMS</span><b>✳</b><span>TECHNICAL LEADERSHIP</span><b>✳</b></div></section>
+
+    <section class="section wrap" id="work">
+      <div class="section-heading"><div><div class="eyebrow">01 / SELECTED WORK</div><h2>From model<br>to <em>meaningful impact.</em></h2></div><p class="section-intro">A selection of work across industrial Computer Vision, synthetic data and applied machine learning. Focused on the complete system — not just the model.</p></div>
+      <article class="project project-featured">
+        <div class="project-art industrial-art">
+          <div class="art-grid"></div><div class="conveyor"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="det-box box-one"><span>OBJECT 01</span></div><div class="det-box box-two"><span>OBJECT 02</span></div><div class="depth-tag">DEPTH MAP <b>● LIVE</b></div>
+          <div class="art-caption">RGB + DEPTH / INSTANCE SEGMENTATION</div>
+        </div>
+        <div class="project-info"><div class="project-meta"><span>01 — INDUSTRIAL COMPUTER VISION</span><span>WASTEFLOW</span></div><h3>Making physical processes<br>measurable with vision.</h3><p>Leading the development of a vision-based system for recycling operations, combining RGB-D sensing, instance segmentation and 3D geometry to estimate material properties on a conveyor.</p><div class="tag-list"><span>YOLO</span><span>RGB-D</span><span>Point Clouds</span><span>Open3D</span><span>OpenVINO</span></div><div class="project-outcome"><span class="outcome-mark">↗</span><span><b>End-to-end ownership</b><br>From data collection and calibration to deployment, monitoring and maintenance.</span></div></div>
+      </article>
+      <article class="project project-reverse">
+        <div class="project-art gaze-art">
+          <div class="gaze-frame"><div class="face-outline"><div class="eye eye-left"><i></i></div><div class="eye eye-right"><i></i></div><div class="nose-line"></div><div class="mouth-line"></div></div><div class="landmark l1"></div><div class="landmark l2"></div><div class="landmark l3"></div><div class="landmark l4"></div><div class="gaze-ray"></div><div class="gaze-target"></div></div>
+          <div class="gaze-stats"><span>LANDMARKS <b>29</b></span><span>SYNTHETIC DATA <b>100K</b></span></div><div class="art-caption">LANDMARK DETECTION / GAZE ESTIMATION</div>
+        </div>
+        <div class="project-info"><div class="project-meta"><span>02 — EYE-GAZE ESTIMATION</span><span>LOGITECH</span></div><h3>Learning gaze from<br>synthetic worlds.</h3><p>Worked on a webcam-based gaze estimation pipeline, using synthetic human data generated in 3D to train a lightweight neural network for facial landmark prediction.</p><div class="tag-list"><span>PyTorch</span><span>MobileNetV3</span><span>Blender</span><span>DAZ 3D</span><span>Panda3D</span></div><div class="project-outcome"><span class="outcome-mark">↗</span><span><b>Research meets engineering</b><br>Explored synthetic data generation, model training and real-time visual debugging.</span></div></div>
+      </article>
+      <div class="project-note"><span class="note-star">✳</span><p>Some implementation details are intentionally omitted or generalized to respect confidentiality and intellectual property.</p></div>
+    </section>
+
+    <section class="capabilities-band"><div class="wrap capabilities-inner"><div><div class="eyebrow">02 / WHAT I BRING</div><h2>Technical depth.<br><em>Product mindset.</em></h2></div><div class="capability-list"><div><span>01</span><b>Computer Vision & 3D</b><p>Detection, segmentation, RGB-D, depth sensing and point-cloud processing.</p></div><div><span>02</span><b>Production ML</b><p>Data pipelines, model development, optimization, deployment and maintenance.</p></div><div><span>03</span><b>Technical Leadership</b><p>Project ownership, technical decisions, mentoring and supervision of student projects.</p></div></div></div></section>
+
+    <section class="section wrap experience-section" id="experience">
+      <div class="section-heading"><div><div class="eyebrow">03 / EXPERIENCE</div><h2>Where I've<br><em>made things happen.</em></h2></div><p class="section-intro">I enjoy staying close to the technology while taking responsibility for the bigger picture: people, priorities, architecture and delivery.</p></div>
+      <div class="timeline">
+        <div class="timeline-row"><div class="timeline-date">CURRENT</div><div class="timeline-main"><h3>ML Lead <span>— WasteFlow</span></h3><p>Leading a small team developing Computer Vision and Machine Learning solutions for industrial recycling. Hands-on across the ML lifecycle, while coordinating a team of 3–4 people and supervising semester and thesis projects.</p><div class="tag-list"><span>Team Leadership</span><span>Computer Vision</span><span>Production ML</span></div></div><div class="timeline-side">SWITZERLAND</div></div>
+        <div class="timeline-row"><div class="timeline-date">INTERNSHIP</div><div class="timeline-main"><h3>Machine Learning Intern <span>— Logitech</span></h3><p>Worked on webcam-based eye-gaze estimation, combining synthetic 3D data generation, deep learning and real-time visualization tools.</p><div class="tag-list"><span>Deep Learning</span><span>Synthetic Data</span><span>3D</span></div></div><div class="timeline-side">SWITZERLAND</div></div>
+      </div>
+    </section>
+
+    <section class="education-section"><div class="wrap education-inner"><div><div class="eyebrow">04 / EDUCATION</div><h2>Strong foundations<br>for <em>applied work.</em></h2></div><div class="education-card"><div class="edu-mark">EPFL</div><div><h3>MSc in Data Science</h3><p>École polytechnique fédérale de Lausanne</p><span>2023</span></div></div><div class="education-card"><div class="edu-mark bocconi">BU</div><div><h3>BSc in Economics and Computer Science</h3><p>Università Bocconi</p><span>MILAN, ITALY</span></div></div></div></section>
+
+    <section class="about-section wrap" id="about"><div class="about-stamp">BUILT<br>WITH<br>CURIOSITY <span>✳</span></div><div class="about-copy"><div class="eyebrow">05 / A LITTLE ABOUT ME</div><h2>Curious by nature.<br><em>Engineer by choice.</em></h2><p>I'm an engineer who likes understanding how things work — and then making them work outside the lab. Beyond technology, I enjoy travelling, sports and climbing. I value curious teams, ambitious problems and work with a tangible impact.</p><div class="about-foot"><span>BASED IN LAUSANNE, SWITZERLAND</span><span>WORKING ACROSS ENGLISH & ITALIAN</span></div></div></section>
+
+    <section class="contact-section" id="contact"><div class="wrap contact-inner"><div class="eyebrow">06 / NEXT STEP</div><h2>Have a challenging<br>problem? <em>Let's talk.</em></h2><p>I'm interested in opportunities across Machine Learning, Applied AI, Computer Vision and 3D Perception — especially where engineering, ownership and real-world impact meet.</p><div class="contact-actions"><a class="button button-primary" href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com <span>↗</span></a><a class="button button-outline" href="YOUR_LINKEDIN_URL" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a><a class="button button-outline" href="YOUR_GITHUB_URL" target="_blank" rel="noreferrer">GitHub <span>↗</span></a></div><div class="contact-bottom"><span>© <span id="year">2026</span> FRANCESCO</span><a href="#top">BACK TO TOP ↑</a><span>DESIGNED TO BE CLEAR, BUILT TO BE USEFUL.</span></div></div></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
