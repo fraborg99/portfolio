@@ -1,25 +1,22 @@
-# Francesco — Personal portfolio
+# Francesco Borg — Portfolio
 
-A responsive, static personal portfolio built with HTML, CSS and a tiny JavaScript file. It is designed to be hosted for free on GitHub Pages.
+Static HTML/CSS, no dependencies or build step.
 
-## Before publishing
+## Preview
+Run `python -m http.server 8000` from this directory and open http://localhost:8000.
 
-1. Open `index.html`.
-2. Replace every instance of `YOUR_EMAIL@example.com` with your professional email.
-3. Replace `YOUR_LINKEDIN_URL` and `YOUR_GITHUB_URL` with your profile URLs.
-4. Review the wording of the WasteFlow and Logitech project descriptions. Keep only information you are allowed to disclose; the current descriptions intentionally avoid confidential implementation details and unverified performance claims.
-5. Add a PDF CV if you want, then link it from the hero or contact section.
+## Publish
+Create or update the public repository `fraborg99.github.io`. Upload the contents of this folder to its root. In Settings → Pages, select Deploy from a branch, main, / (root).
 
-## Publish with GitHub Pages
+## Before publication
+- Verify the dates, titles, CV and public contact information.
+- Obtain permission for company-specific information, including existing metrics and claims.
+- Replace conceptual SVG workflows with authorized project visuals where possible.
+- Add verified metrics, individual technical decisions, evaluation protocols and public repository links only when available.
+- The workflow diagrams are illustrative, not actual architectures. No additional performance figures were invented.
+- Test mobile and desktop layouts in a browser.
 
-1. Create a public GitHub repository, for example `francesco-portfolio`.
-2. Upload the contents of this folder to the repository root (so `index.html` is at the root).
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-5. After GitHub finishes deploying, your site will be available at `https://YOUR_GITHUB_USERNAME.github.io/francesco-portfolio/`.
+V5: Four original conceptual SVG illustrations for WasteFlow and Logitech. These are not actual project imagery, training data or experimental results.
 
-For a personal domain, configure the custom domain under Settings → Pages and add the DNS records requested by GitHub.
-
-## Local preview
-
-Open `index.html` in a browser. No build step or dependencies are required. Google Fonts are loaded remotely; the site falls back to system fonts if unavailable.
+## Brand assets
+Logo previews are externally hosted: WasteFlow via Trust Village and Logitech via Wikimedia Commons. Obtain permission before public use, especially Logitech (https://www.logitech.com/en-us/tos/trademark-guidelines). Replace external URLs with approved local logo files before publication. The site is a personal portfolio, not endorsed by the companies. Master’s thesis grade: 6.0/6.0 (highest possible grade).
